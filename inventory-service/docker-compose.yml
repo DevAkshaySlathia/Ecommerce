@@ -1,0 +1,14 @@
+
+services:
+  postgres:
+    image: postgres:18
+    container_name: inventory-service
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: inventoryDB
+      POSTGRES_USER: root
+      POSTGRES_PASSWORD: root
+
+    ports:
+      - "5433:5432"
